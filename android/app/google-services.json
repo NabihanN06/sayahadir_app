@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308687493176",
+    "project_id": "sayahadir-app",
+    "storage_bucket": "sayahadir-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308687493176:android:9212113ba0815cc4f02ecd",
+        "android_client_info": {
+          "package_name": "com.example.sayahadir_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfn3QQPApNxfKaGEGyezqo7KVTPtHsu5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
